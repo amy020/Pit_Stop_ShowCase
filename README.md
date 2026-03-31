@@ -26,7 +26,7 @@ The app gives you:
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -61,13 +61,13 @@ lib/
 
 > **Note:** Full source code is in a private repository (academic integrity / security). This repo is a portfolio showcase. Contact me if you'd like a walkthrough.
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Push notifications when a nearby lot opens up
 - [ ] Historical heatmap — see which lots fill up at which times
 - [ ] Permit-type filtering (Staff, Student, ADA)
 
-## 👩‍💻 Author
+## Author
 
 **Amy S. Gomez**
 CS Student · California Baptist University · ML/AI Concentration
